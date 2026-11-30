@@ -30,7 +30,8 @@
 
 ## Connect with me
 
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zjrwan6@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaidjarwan)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-1E1E1E?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ZaidJarwan)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zjrwan6@gmail.com)
+
 
